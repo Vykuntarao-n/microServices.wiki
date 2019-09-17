@@ -78,7 +78,9 @@ Practical Considerations
 
 * How would this look with microservices ? 
 
-![](https://github.com/Vykuntarao-n/microServices/blob/master/monolithicApplictaion.PNG)
+![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion.PNG)
+
+![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_details.PNG)
 
 
 
