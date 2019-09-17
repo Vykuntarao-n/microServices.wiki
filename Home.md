@@ -29,7 +29,7 @@ Fine Grained SOA
 
 # Microservices - Working Definition 
 
-Composing a single application using a suite of small services
+Composing a single application using a suite of small services\n
 (rather than a single monolithic application) 
 
 Each running as independent process
