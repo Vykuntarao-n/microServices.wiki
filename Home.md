@@ -35,7 +35,7 @@ Fine Grained SOA
 * Each running as independent process
 (not merely modules/components with a single executable)
 
-* Inter communicate visa open protocols
+* Inter communicate via open protocols
 (Like HTTP/REST or messaging)
 
 * Separately Written deployed scale and maintained
