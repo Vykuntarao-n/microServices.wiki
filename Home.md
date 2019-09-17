@@ -29,19 +29,19 @@ Fine Grained SOA
 
 # Microservices - Working Definition 
 
-Composing a single application using a suite of small services
+* Composing a single application using a suite of small services
 (rather than a single monolithic application) 
 
-Each running as independent process
+* Each running as independent process
 (not merely modules/components with a single executable)
 
-Inter communicate visa open protocols
+* Inter communicate visa open protocols
 (Like HTTP/REST or messaging)
 
-Separately Written deployed scale and maintained
+* Separately Written deployed scale and maintained
 (potentially in different languages)
 
-Services encapsulate business Capability
+* Services encapsulate business Capability
 (rather than language constructs (classes, packages) as primary way to encapsulate
 
-Services are independently replaceable and up gradable 
+* Services are independently replaceable and up gradable 
