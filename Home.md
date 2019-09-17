@@ -70,11 +70,11 @@ Practical Considerations
   * Web Mobile Interfaces
   * Functions for: 
     * Searching for products
-* Product Catalog
-* * * Inventor Management
-* * * Shopping Cart
-* * * Checkout
-* * * Fulfillment
+    * Product Catalog
+    * Inventor Management
+    * Shopping Cart
+    * Checkout
+    * Fulfillment
 
 * How would this look with microservices
 
