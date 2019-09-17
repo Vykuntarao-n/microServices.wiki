@@ -77,6 +77,7 @@ Practical Considerations
     * Fulfillment
 
 * How would this look with microservices ? 
+
 ![](https://github.com/Vykuntarao-n/microServices/blob/master/monolithicApplictaion.PNG)
 
 
