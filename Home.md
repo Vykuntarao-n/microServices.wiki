@@ -67,10 +67,10 @@ Practical Considerations
 # Microservices example
 
 * Consider a monolithic shopping cart application
-* * Web Mobile Interfaces
-* * Functions for: 
-* * * Searching for products
-* * * Product Catalog
+  * Web Mobile Interfaces
+  * Functions for: 
+    * Searching for products
+* Product Catalog
 * * * Inventor Management
 * * * Shopping Cart
 * * * Checkout
