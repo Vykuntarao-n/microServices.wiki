@@ -58,11 +58,26 @@ NEW ! you may be using microservices now and not Know it !!
 # Module Outline
 Defining Microservices
 
-Microservices Explanation
-Understand the Monolith
-Understand Microservices
+* Microservices Explanation
+* Understand the Monolith
+* Understand Microservices
 
 Practical Considerations 
+
+# Microservices example
+
+* Consider a monolithic shopping cart application
+* * Web Mobile Interfaces
+* * Functions for: 
+* * * Searching for products
+* * * Product Catalog
+* * * Inventor Management
+* * * Shopping Cart
+* * * Checkout
+* * * Fulfillment
+
+* How would this look with microservices
+
 
 
 
