@@ -49,9 +49,11 @@ Fine Grained SOA
 # Micro services are _**not**_
 
 ## The same as SOA
-* SOA is about integrating various enterprise applications. Microservices are mainly about decoupling single applications. 
+* SOA is about integrating various enterprise applications.
+* Microservices are mainly about decoupling single applications. 
 * A Silver bullet 
-The microservices approach involves drawbacks and risks
+
+The microservices approach involves drawbacks and risks.
 NEW ! you may be using microservices now and not Know it !! 
 
 
