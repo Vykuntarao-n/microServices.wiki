@@ -46,9 +46,8 @@ Fine Grained SOA
 
 * Services are independently replaceable and up gradable 
 
-# Microservices are _**not**_
+# Microservices are _**not**_ The same as SOA
 
-## The same as SOA
 * SOA is about integrating various enterprise applications.
 * Microservices are mainly about decoupling single applications. 
 * A Silver bullet 
