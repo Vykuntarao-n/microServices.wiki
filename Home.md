@@ -80,9 +80,29 @@ Practical Considerations
 
 ![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion.PNG)
 
+When we look monolithic application details, here is how it look like  
 
 ![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_Details.PNG)
 
+# Monolithic Challenges 
 
+The monolithic architecture is looking great and works fine as well, then why we need the microservices application ? 
+
+![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_challenges.PNG)
+
+
+In last 15 years we have smartphones, tablets, smart TV's watches and watches. The controller we have in the monolithic is not designed for the web interfaces not designed for the other channels. Also we have to think about the mobile networks they are sensitive to chatty interfaces !!  We also have to think about the different type of persistence and backed technologies. 10 years ago we have only the relational databases. One size fits all solutions for us for many years. But no we have lot of specialized technologies that offer really super performance for specific use case. 
+
+For example think about the our product search our product search is going to be much faster and much more robust if we can get it out of a RDBMS and use something like Elastic Search. 
+
+Product reviews are stored more flexibly in a document store like MongoDB and plus with the something like MongoDB we donot have to worry about the things like schema changes. 
+
+Shopping cart will be lot faster if we can use the simple key value store like Redis. 
+
+Plus we still have needs to access legacy back end technologies like let;s say SAP for orders and shipping. 
+
+We might decided it;s much easier to let PayPal handle all the payments for us. 
+
+Now please don't think from this diagram here that relational databases are going away !! They are still the Swill Army Knife of storage technology. The point here is that we ate more likely to embrace a plethora of back end technologies in our single application written in a single language we have to streach a bit to accommodate all the various needs. 
 
  
