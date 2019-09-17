@@ -45,3 +45,7 @@ Fine Grained SOA
 (rather than language constructs (classes, packages) as primary way to encapsulate
 
 * Services are independently replaceable and up gradable 
+
+# Micro services are _**not**_
+***
+ 
