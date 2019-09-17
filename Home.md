@@ -105,4 +105,8 @@ We might decided it;s much easier to let PayPal handle all the payments for us.
 
 Now please don't think from this diagram here that relational databases are going away !! They are still the Swill Army Knife of storage technology. The point here is that we ate more likely to embrace a plethora of back end technologies in our single application written in a single language we have to streach a bit to accommodate all the various needs for one thing I will have to have all of the jars and supporting libraries for all of these technologies in single executable. 
 
- 
+![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_challenges_1.PNG)
+
+Here is another thing to think about our monolithic code base is a single application. Its a single code base. Now if its small enough it;s pretty easy for a single team to implement feature say from a list of features here a backlog and relatively easy to manage source using the source code management and it is fairly easy to test and deploy hopefully using some type of techniques like Continuous Integration and Delivery(CICD) pipeline. What if the system is large and complex and what if there are large number of features need to to be implemented reasonably quickly. Well we are going to need a large teams and inevitably will have a large codebase and large teams are. Large teams are hard to manage and so our codebase. 
+
+
