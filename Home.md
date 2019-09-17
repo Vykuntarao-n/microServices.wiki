@@ -80,7 +80,8 @@ Practical Considerations
 
 ![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion.PNG)
 
-![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_details.PNG)
+
+![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_Details.PNG)
 
 
 
