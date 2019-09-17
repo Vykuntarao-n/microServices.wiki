@@ -76,7 +76,7 @@ Practical Considerations
     * Checkout
     * Fulfillment
 
-* How would this look with microservices
+* How would this look with microservices ? 
 
 
 
