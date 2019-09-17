@@ -27,5 +27,10 @@ Fine Grained SOA
 - Adrian Cockcroft - Netflix
 ```
 
+# Microservices - Working Definition 
 
+Composing a single application using a suite of small services
+(rather than a single monolithic application) 
 
+Each running as independent process
+(not merely modules/components with a single executable)
