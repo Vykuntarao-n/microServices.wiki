@@ -46,7 +46,7 @@ Fine Grained SOA
 
 * Services are independently replaceable and up gradable 
 
-# Micro services are _**not**_
+# Microservices are _**not**_
 
 ## The same as SOA
 * SOA is about integrating various enterprise applications.
@@ -56,6 +56,14 @@ Fine Grained SOA
 The microservices approach involves drawbacks and risks.
 NEW ! you may be using microservices now and not Know it !! 
 
+# Module Outline
+Defining Microservices
+
+Microservices Explanation
+Understand the Monolith
+Understand Microservices
+
+Practical Considerations 
 
 
 
