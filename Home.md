@@ -72,7 +72,7 @@ Practical Considerations
   * Functions for: 
     * Searching for products
     * Product Catalog
-    * Inventor Management
+    * Inventory Management
     * Shopping Cart
     * Checkout
     * Fulfillment
