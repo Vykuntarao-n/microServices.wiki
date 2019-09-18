@@ -92,7 +92,7 @@ The monolithic architecture is looking great and works fine as well, then why we
 ![](https://github.com/Vykuntarao-n/microServices/blob/master/wiki/monolithicApplictaion_challenges.PNG)
 
 
-In last 15 years we have smartphones, tablets, smart TV's watches and watches. The controller we have in the monolithic is not designed for the web interfaces are not designed for the other channels. Also we have to think about the mobile networks they are sensitive to chatty interfaces !!  We also have to think about the different type of persistence and backed technologies. 10 years ago we have only the relational databases. One size fits all solutions for us for many years. But no we have lot of specialized technologies that offer really super performance for specific use case. 
+In last 15 years we have smartphones, tablets, smart TV's and watches. The controllers we have in the monolithic is not designed for the web interfaces, are not designed for the other channels. Also we have to think about the mobile networks they are sensitive to chatty interfaces !!  We also have to think about the different type of persistence and backed technologies. 10 years ago we have only the relational databases. One size fits all solutions for us for many years. But no we have lot of specialized technologies that offer really super performance for specific use case. 
 
 For example think about the our product search our product search is going to be much faster and much more robust if we can get it out of a RDBMS and use something like Elastic Search. 
 
